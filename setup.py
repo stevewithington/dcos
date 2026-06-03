@@ -53,12 +53,12 @@ setup(
         # DCOS-21656 - `botocore`` requires less than 2.7.0 while
         # `analytics-python` package installs 2.7.0 version
         'python-dateutil>=2.1,<2.7.0',
-        'aiohttp==0.22.5',
+        'aiohttp==3.14.0',
         'analytics-python',
         'coloredlogs',
         'Flask',
         'flask-compress',
-        'urllib3==1.24.2',
+        'urllib3==2.7.0',
         'chardet',
         'PyJWT',
         # Pins taken from 'azure==2.0.0rc4'
@@ -78,10 +78,10 @@ setup(
         'pytest',
         'pyyaml',
         'responses',
-        'requests==2.20.1',
+        'requests==2.33.0',
         'retrying',
         'schema',
-        'wheel==0.33.1',
+        'wheel==0.38.1',
         'keyring==9.1',  # FIXME: pin keyring to prevent dbus dep
         'teamcity-messages'],
     entry_points={
